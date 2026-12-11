@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 1480" width="950" height="1480" style="background:#ffffff; font-family:'Segoe UI', Arial, sans-serif;">
+  <style>
+    .actor-line { stroke: #111827; stroke-width: 2.2; stroke-linecap: round; }
+    .actor-circle { fill: #ffffff; stroke: #111827; stroke-width: 2.2; }
+    .actor-text { font-size: 15px; font-weight: 700; fill: #111827; text-anchor: middle; }
+    .usecase-oval { fill: #ffffff; stroke: #111827; stroke-width: 1.8; }
+    .usecase-text { font-size: 13.5px; fill: #111827; text-anchor: middle; font-weight: 500; }
+    .connector { stroke: #374151; stroke-width: 1.6; fill: none; }
+    .title-text { font-size: 20px; font-weight: 800; fill: #111827; text-anchor: middle; letter-spacing: 0.5px; }
+    .boundary-box { fill: none; stroke: #111827; stroke-width: 2; }
+    .boundary-title { font-size: 16px; font-weight: 700; fill: #1f2937; text-anchor: middle; }
+  </style>
+
+  <!-- Title -->
+  <text x="475" y="38" class="title-text">Unified Use Case Diagram — Smart Advisory System (SASMF)</text>
+
+  <!-- System Boundary -->
+  <rect x="230" y="60" width="490" height="1395" rx="8" class="boundary-box" />
+  <text x="475" y="88" class="boundary-title">Farmer Advisory &amp; Management System (SASMF)</text>
+
+  <!-- ==================== ACTOR: ADMIN (Top Left) ==================== -->
+  <g transform="translate(110, 240)">
+    <!-- Stick Figure -->
+    <circle cx="0" cy="-45" r="16" class="actor-circle" />
+    <line x1="0" y1="-29" x2="0" y2="12" class="actor-line" />
+    <line x1="-28" y1="-12" x2="28" y2="-12" class="actor-line" />
+    <line x1="0" y1="12" x2="-22" y2="52" class="actor-line" />
+    <line x1="0" y1="12" x2="22" y2="52" class="actor-line" />
+    <text x="0" y="76" class="actor-text">Admin</text>
+  </g>
+
+  <!-- ==================== ACTOR: AGRICULTURAL EXPERT (Top/Mid Right) ==================== -->
+  <g transform="translate(840, 520)">
+    <!-- Stick Figure -->
+    <circle cx="0" cy="-45" r="16" class="actor-circle" />
+    <line x1="0" y1="-29" x2="0" y2="12" class="actor-line" />
+    <line x1="-28" y1="-12" x2="28" y2="-12" class="actor-line" />
+    <line x1="0" y1="12" x2="-22" y2="52" class="actor-line" />
+    <line x1="0" y1="12" x2="22" y2="52" class="actor-line" />
+    <text x="0" y="74" class="actor-text">Agricultural</text>
+    <text x="0" y="93" class="actor-text">Expert</text>
+  </g>
+
+  <!-- ==================== ACTOR: FARMER (Bottom Left) ==================== -->
+  <g transform="translate(110, 1020)">
+    <!-- Stick Figure -->
+    <circle cx="0" cy="-45" r="16" class="actor-circle" />
+    <line x1="0" y1="-29" x2="0" y2="12" class="actor-line" />
+    <line x1="-28" y1="-12" x2="28" y2="-12" class="actor-line" />
+    <line x1="0" y1="12" x2="-22" y2="52" class="actor-line" />
+    <line x1="0" y1="12" x2="22" y2="52" class="actor-line" />
+    <text x="0" y="76" class="actor-text">Farmer</text>
+  </g>
+
+  <!-- ==================== USE CASES (OVALS) ==================== -->
+
+  <!-- 1. Registration & Authentication -->
+  <ellipse cx="475" cy="130" rx="145" ry="24" class="usecase-oval" />
+  <text x="475" y="135" class="usecase-text">Registration &amp; Authentication</text>
+
+  <!-- 2. Manage User Accounts (Farmers & Experts) -->
+  <ellipse cx="475" cy="195" rx="160" ry="24" class="usecase-oval" />
+  <text x="475" y="200" class="usecase-text">Manage User Accounts (Farmers &amp; Experts)</text>
+
+  <!-- 3. Role Switcher & Permission Control -->
+  <ellipse cx="475" cy="260" rx="155" ry="24" class="usecase-oval" />
+  <text x="475" y="265" class="usecase-text">Role Switcher &amp; Permission Control</text>
+
+  <!-- 4. Manage Govt Schemes Portal -->
+  <ellipse cx="475" cy="325" rx="145" ry="24" class="usecase-oval" />
+  <text x="475" y="330" class="usecase-text">Manage Govt Schemes Portal</text>
+
+  <!-- 5. Manage Mandi Price Data -->
+  <ellipse cx="475" cy="390" rx="145" ry="24" class="usecase-oval" />
+  <text x="475" y="395" class="usecase-text">Manage Mandi Price Data</text>
+
+  <!-- 6. Broadcast Alerts & Notifications -->
+  <ellipse cx="475" cy="455" rx="150" ry="24" class="usecase-oval" />
+  <text x="475" y="460" class="usecase-text">Broadcast Alerts &amp; Notifications</text>
+
+  <!-- 7. View System Audit Logs & Analytics -->
+  <ellipse cx="475" cy="520" rx="155" ry="24" class="usecase-oval" />
+  <text x="475" y="525" class="usecase-text">View System Audit Logs &amp; Analytics</text>
+
+  <!-- 8. Moderate Forum Q&A & Community Posts -->
+  <ellipse cx="475" cy="585" rx="165" ry="24" class="usecase-oval" />
+  <text x="475" y="590" class="usecase-text">Moderate Forum Q&amp;A &amp; Posts</text>
+
+  <!-- 9. Access Expert Moderation Desk -->
+  <ellipse cx="475" cy="650" rx="150" ry="24" class="usecase-oval" />
+  <text x="475" y="655" class="usecase-text">Access Expert Moderation Desk</text>
+
+  <!-- 10. Review & Validate AI Pest Scans -->
+  <ellipse cx="475" cy="715" rx="155" ry="24" class="usecase-oval" />
+  <text x="475" y="720" class="usecase-text">Review &amp; Validate AI Pest Scans</text>
+
+  <!-- 11. Prescribe Chemical & Organic Dosages -->
+  <ellipse cx="475" cy="780" rx="165" ry="24" class="usecase-oval" />
+  <text x="475" y="785" class="usecase-text">Prescribe Chemical &amp; Organic Dosages</text>
+
+  <!-- 12. Search Crop Dosage Database -->
+  <ellipse cx="475" cy="845" rx="150" ry="24" class="usecase-oval" />
+  <text x="475" y="850" class="usecase-text">Search Crop Dosage Database</text>
+
+  <!-- 13. Publish Seasonal Crop Advisories -->
+  <ellipse cx="475" cy="910" rx="155" ry="24" class="usecase-oval" />
+  <text x="475" y="915" class="usecase-text">Publish Seasonal Crop Advisories</text>
+
+  <!-- 14. Answer Forum Queries with Expert Badge -->
+  <ellipse cx="475" cy="975" rx="165" ry="24" class="usecase-oval" />
+  <text x="475" y="980" class="usecase-text">Answer Forum Queries with Expert Badge</text>
+
+  <!-- 15. Manage Profile & Land Details -->
+  <ellipse cx="475" cy="1040" rx="145" ry="24" class="usecase-oval" />
+  <text x="475" y="1045" class="usecase-text">Manage Profile &amp; Land Details</text>
+
+  <!-- 16. Submit Crop Query & Soil Parameters -->
+  <ellipse cx="475" cy="1105" rx="160" ry="24" class="usecase-oval" />
+  <text x="475" y="1110" class="usecase-text">Submit Crop Query &amp; Soil Parameters</text>
+
+  <!-- 17. Upload Pest Photo & View AI Diagnosis -->
+  <ellipse cx="475" cy="1170" rx="165" ry="24" class="usecase-oval" />
+  <text x="475" y="1175" class="usecase-text">Upload Pest Photo &amp; View AI Diagnosis</text>
+
+  <!-- 18. Check Live APMC Mandi Rates -->
+  <ellipse cx="475" cy="1235" rx="150" ry="24" class="usecase-oval" />
+  <text x="475" y="1240" class="usecase-text">Check Live APMC Mandi Rates</text>
+
+  <!-- 19. View Weather Advisories & Alerts -->
+  <ellipse cx="475" cy="1300" rx="155" ry="24" class="usecase-oval" />
+  <text x="475" y="1305" class="usecase-text">View Weather Advisories &amp; Alerts</text>
+
+  <!-- 20. Search Govt Schemes & Apply -->
+  <ellipse cx="475" cy="1365" rx="145" ry="24" class="usecase-oval" />
+  <text x="475" y="1370" class="usecase-text">Search Govt Schemes &amp; Apply</text>
+
+  <!-- 21. Participate in Forum & Community Q&A -->
+  <ellipse cx="475" cy="1425" rx="165" ry="24" class="usecase-oval" />
+  <text x="475" y="1430" class="usecase-text">Participate in Forum &amp; Community Q&amp;A</text>
+
+
+  <!-- ==================== CONNECTORS: ADMIN (Left) ==================== -->
+  <!-- Admin -> Registration -->
+  <line x1="140" y1="215" x2="330" y2="130" class="connector" />
+  <!-- Admin -> Manage Users -->
+  <line x1="140" y1="230" x2="315" y2="195" class="connector" />
+  <!-- Admin -> Role Switcher -->
+  <line x1="140" y1="245" x2="320" y2="260" class="connector" />
+  <!-- Admin -> Manage Schemes -->
+  <line x1="140" y1="260" x2="330" y2="325" class="connector" />
+  <!-- Admin -> Manage Mandi -->
+  <line x1="140" y1="275" x2="330" y2="390" class="connector" />
+  <!-- Admin -> Broadcast Alerts -->
+  <line x1="140" y1="290" x2="325" y2="455" class="connector" />
+  <!-- Admin -> View Audit Logs -->
+  <line x1="140" y1="305" x2="320" y2="520" class="connector" />
+  <!-- Admin -> Moderate Forum -->
+  <line x1="140" y1="320" x2="310" y2="585" class="connector" />
+
+
+  <!-- ==================== CONNECTORS: AGRICULTURAL EXPERT (Right) ==================== -->
+  <!-- Expert -> Registration -->
+  <path d="M 810 470 Q 770 200 620 135" class="connector" />
+  <!-- Expert -> Moderate Forum -->
+  <line x1="810" y1="500" x2="640" y2="585" class="connector" />
+  <!-- Expert -> Access Moderation Desk -->
+  <line x1="810" y1="520" x2="625" y2="650" class="connector" />
+  <!-- Expert -> Review AI Pest Scans -->
+  <line x1="810" y1="540" x2="630" y2="715" class="connector" />
+  <!-- Expert -> Prescribe Dosages -->
+  <line x1="810" y1="560" x2="640" y2="780" class="connector" />
+  <!-- Expert -> Search Crop Dosage Database -->
+  <line x1="810" y1="580" x2="625" y2="845" class="connector" />
+  <!-- Expert -> Publish Seasonal Advisories -->
+  <line x1="810" y1="600" x2="630" y2="910" class="connector" />
+  <!-- Expert -> Answer Forum Queries -->
+  <line x1="810" y1="620" x2="640" y2="975" class="connector" />
+
+
+  <!-- ==================== CONNECTORS: FARMER (Bottom Left) ==================== -->
+  <!-- Farmer -> Registration -->
+  <path d="M 140 980 Q 70 540 330 130" class="connector" />
+  <!-- Farmer -> Manage Profile -->
+  <line x1="140" y1="1000" x2="330" y2="1040" class="connector" />
+  <!-- Farmer -> Submit Crop Query -->
+  <line x1="140" y1="1015" x2="315" y2="1105" class="connector" />
+  <!-- Farmer -> Upload Pest Photo -->
+  <line x1="140" y1="1030" x2="310" y2="1170" class="connector" />
+  <!-- Farmer -> Check Mandi Rates -->
+  <line x1="140" y1="1045" x2="325" y2="1235" class="connector" />
+  <!-- Farmer -> View Weather Alerts -->
+  <line x1="140" y1="1060" x2="320" y2="1300" class="connector" />
+  <!-- Farmer -> Search Schemes -->
+  <line x1="140" y1="1075" x2="330" y2="1365" class="connector" />
+  <!-- Farmer -> Participate in Forum -->
+  <line x1="140" y1="1090" x2="310" y2="1425" class="connector" />
+
+</svg>

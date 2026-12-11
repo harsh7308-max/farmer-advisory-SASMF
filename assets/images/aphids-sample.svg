@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D3142" />
+      <stop offset="100%" stop-color="#1B2333" />
+    </linearGradient>
+    <linearGradient id="leafGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A7C957" />
+      <stop offset="50%" stop-color="#6A994E" />
+      <stop offset="100%" stop-color="#386641" />
+    </linearGradient>
+    <linearGradient id="aphidGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E9D8A6" />
+      <stop offset="100%" stop-color="#94D2BD" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="300" height="200" fill="url(#bgGrad2)" />
+
+  <!-- Ambient lights -->
+  <circle cx="220" cy="150" r="90" fill="rgba(106, 153, 78, 0.15)" />
+
+  <!-- Main Plant Stem & Leaf -->
+  <path d="M 30 180 Q 90 120 180 90" stroke="#386641" stroke-width="7" fill="none" stroke-linecap="round" />
+  
+  <!-- Leaf -->
+  <path d="M 80 130 C 90 50, 190 40, 260 80 C 230 150, 150 160, 80 130 Z" fill="url(#leafGrad2)" />
+  
+  <!-- Veins -->
+  <path d="M 80 130 Q 170 100 260 80" stroke="#C7F9CC" stroke-width="3" fill="none" />
+  <path d="M 120 120 Q 150 85 180 75" stroke="#A7C957" stroke-width="1.8" fill="none" />
+  <path d="M 160 105 Q 190 75 220 70" stroke="#A7C957" stroke-width="1.8" fill="none" />
+  <path d="M 140 115 Q 145 135 150 145" stroke="#A7C957" stroke-width="1.8" fill="none" />
+  <path d="M 180 100 Q 190 125 200 135" stroke="#A7C957" stroke-width="1.8" fill="none" />
+
+  <!-- Aphid Colony / Infestation (Small cluster of insects) -->
+  <!-- Insect 1 -->
+  <ellipse cx="145" cy="98" rx="6" ry="4" fill="#EE9B00" />
+  <circle cx="141" cy="98" r="3" fill="#CA6702" />
+  
+  <!-- Insect 2 -->
+  <ellipse cx="155" cy="102" rx="7" ry="4.5" fill="#E9D8A6" />
+  <circle cx="151" cy="102" r="3" fill="#94D2BD" />
+
+  <!-- Insect 3 -->
+  <ellipse cx="165" cy="96" rx="6" ry="4" fill="#EE9B00" />
+  
+  <!-- Insect 4 -->
+  <ellipse cx="175" cy="92" rx="5.5" ry="3.5" fill="#CA6702" />
+
+  <!-- Insect 5 -->
+  <ellipse cx="150" cy="112" rx="6" ry="4" fill="#E9D8A6" />
+
+  <!-- Insect 6 -->
+  <ellipse cx="162" cy="110" rx="5" ry="3" fill="#EE9B00" />
+
+  <!-- Insect 7 -->
+  <ellipse cx="138" cy="105" rx="5" ry="3.5" fill="#E9D8A6" />
+
+  <!-- Yellowing curl effect on leaf edge -->
+  <path d="M 220 70 Q 250 72 260 80 Q 245 95 230 110" stroke="#E9D8A6" stroke-width="4" fill="none" opacity="0.6" />
+
+  <!-- Label Badge Overlay -->
+  <rect x="12" y="12" width="125" height="26" rx="6" fill="rgba(0,0,0,0.5)" backdrop-filter="blur(4px)" />
+  <text x="22" y="29" fill="#F8F9FA" font-family="'Segoe UI', Poppins, sans-serif" font-size="12" font-weight="600">🐛 Aphids Attack</text>
+</svg>

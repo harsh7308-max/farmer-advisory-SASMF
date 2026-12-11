@@ -1,0 +1,4 @@
+pillow
+scikit-learn
+numpy
+pandas
